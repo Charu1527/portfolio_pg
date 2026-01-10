@@ -1,0 +1,151 @@
+body {
+  background-color: #000;
+  color: #fff;
+  margin: 0;
+}
+.dp img{
+    float: right;
+    height: 200px;
+    width: 200px;
+    border-radius: 900px;
+    position:relative;
+    right:100px;
+}
+.dp{
+    top: 0;
+    right:150 px;
+}
+header{
+    top: 0px;
+    background-color: beige;
+    position: relative;
+    height: 40px;
+    color: black;
+    text-align: center;
+    font-size:1.2em ;
+    width:100%;
+}
+nav{
+    position:sticky;
+    z-index: 1;
+    top: 20px;
+    padding: 2px;
+    background-color:rgb(11, 10, 6);
+}
+nav li{
+    display: inline;
+    font-size: 24px;
+    width: 40%;
+    margin: 0 120px;
+}
+nav li a{
+    color: rgb(155, 142, 124);
+    text-decoration: none;
+}
+section div h2{
+    font: 3em sans-serif;
+    color: #cec6ca;
+}
+div h2 span{
+    font-size: 2em;
+    font-family: serif;
+    color: rgb(222, 161, 205);
+}
+
+article{
+    margin-block: 2px;
+    margin-top: 250px;   /* shifts everything down */
+}
+article h1{
+    font-size: 2.5em;
+    text-align: center;
+    font-weight: bold;
+    color: rgb(240, 237, 230);
+    background-color: #100303;
+}
+article h2{
+    color: #a6a4a5;
+}
+article p{
+    left: 200px;
+    display:inline;
+}
+article div{
+    border: 2px solid rgb(121, 90, 67);
+    padding-left:2%;
+    border-radius: 36px;
+    margin: 50px ;
+    margin-left: 450px;
+    margin-right: 200px;
+    font-size: 1.3em ;
+}
+.skill{
+    margin-top: 100px;
+    
+}
+.skill h1{
+    font-size: 2.5em;
+    text-align: center;
+    font-weight: bold;
+    color: rgb(232, 239, 245);
+    background-color: rgba(12, 12, 12, 0.641);
+}
+.s1{
+    border: 2px solid rgb(121, 90, 67);
+    padding-left:2%;
+    border-radius: 36px;
+    margin: 30px ;
+    margin-left: 450px;
+    margin-right: 200px;
+    font-size: 1.3em ;
+    background-color: rgb(72, 60, 60);
+}
+.s1 h2{
+    color: rgb(196, 200, 231);
+    font-size: bold;
+}
+
+.s2{
+    border: 2px solid rgb(121, 90, 67);
+    padding-left:2%;
+    border-radius: 36px;
+    margin-top: 50px ;
+    margin-left: 200px;
+    margin-right: 450px;
+    font-size: 1.3em ;
+    background-color: rgb(76, 51, 64);
+}
+.s2 h2{
+    color: rgb(185, 186, 196);
+    font-size: bold;
+}
+footer{
+    margin-top: 80px;
+}
+footer h2{
+    text-align: center;
+    font-size:2.2em;
+    font-weight: bold;
+    color:aliceblue;
+}
+footer li a{
+    text-decoration: none;
+    color:#e7dddd
+}
+footer ul{
+    border: 2px solid rgb(121, 90, 67);
+    padding-left:2%;
+    border-radius: 20px;
+    margin-top: 50px ;
+    margin-left: 150px;
+    margin-right: 150px;
+    font-size: 1.5em ;
+    background-color: rgb(18, 16, 17);
+    
+}
+.left{
+    left:50px;
+    top:0;
+    width: 200px;
+    height: auto;
+}
